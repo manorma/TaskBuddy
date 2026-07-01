@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No cloud backup rules needed: local Room DB + DataStore only, and secrets are excluded. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="dailypilot_settings.preferences_pb" />
+</full-backup-content>

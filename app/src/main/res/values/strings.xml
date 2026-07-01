@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TaskBuddy</string>
+    <string name="assistant_greeting">Hi, I\'m TaskBuddy. Tap the mic and tell me what you need.</string>
+    <string name="mic_permission_rationale">TaskBuddy needs microphone access to hear your voice commands.</string>
+    <string name="camera_permission_rationale">TaskBuddy needs camera access to turn photos of notes into tasks.</string>
+    <string name="notification_channel_reminders">Task reminders</string>
+    <string name="notification_channel_reminders_desc">Notifies you when a task\'s due time arrives</string>
+</resources>
