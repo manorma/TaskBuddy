@@ -28,9 +28,13 @@ class HomeViewModel @Inject constructor(
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     fun quickAddTask(title: String) {
+        addTask(title)
+    }
+
+    fun addTask(title: String, notes: String? = null, dueAt: java.time.Instant? = null) {
         if (title.isBlank()) return
         viewModelScope.launch {
-            val task = createTaskUseCase(title = title)
+            val task = createTaskUseCase(title = title, notes = notes, dueAt = dueAt)
             reminderScheduler.scheduleIfNeeded(task)
         }
     }
